@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="549" viewBox="0 0 860 549" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">
+<rect x="0" y="0" width="860" height="549" rx="10" fill="#16161e"/>
+<rect x="0" y="0" width="860" height="40" rx="10" fill="#1a1b26"/>
+<rect x="0" y="20" width="860" height="20" fill="#1a1b26"/>
+<line x1="0" y1="40" x2="860" y2="40" stroke="#292e42"/>
+<circle cx="22" cy="20" r="6" fill="#f7768e"/><circle cx="42" cy="20" r="6" fill="#e0af68"/><circle cx="62" cy="20" r="6" fill="#9ece6a"/>
+<text x="430" y="24" text-anchor="middle" fill="#565f89" font-size="12">pumpfun-tracker — npm start</text>
+<g xml:space="preserve">
+<text x="24" y="66" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">$ </tspan>
+<tspan fill="#c0caf5">npm start</tspan>
+</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.22s" dur="0.28s" fill="freeze"/>
+<rect x="24" y="73" width="340" height="58" rx="6" fill="none" stroke="#7dcfff"/>
+<text x="194" y="99" text-anchor="middle" fill="#7dcfff" font-weight="bold">Pump.fun Tracker</text>
+<text x="194" y="119" text-anchor="middle" fill="#89ddff">live buy/sell · foreign vs own · PnL</text>
+</g>
+<text x="24" y="159" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.44s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">Mint     : </tspan>
+<tspan fill="#c0caf5">Hxq2…pump</tspan>
+<tspan fill="#565f89">   (bonding curve)</tspan>
+</text>
+<text x="24" y="178" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.66s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">Own      : </tspan>
+<tspan fill="#c0caf5">3 wallets</tspan>
+<tspan fill="#565f89"> split from foreign</tspan>
+</text>
+<text x="24" y="197" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.88s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">Whale    : </tspan>
+<tspan fill="#c0caf5">≥ 2.0 SOL</tspan>
+<tspan fill="#565f89">   Min Δ : </tspan>
+<tspan fill="#c0caf5">0.05 SOL</tspan>
+</text>
+<text x="24" y="216" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.10s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="235" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.32s" dur="0.28s" fill="freeze"/>
+<tspan fill="#e0af68">⚠  DEMO mode — simulated stream · full engine → </tspan>
+<tspan fill="#7dcfff">@crypto_coruption</tspan>
+</text>
+<text x="24" y="254" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.54s" dur="0.28s" fill="freeze"/>
+<tspan fill="#7aa2f7">◇ WS connected · curve phase detected · watching</tspan>
+</text>
+<text x="24" y="273" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.76s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="292" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.98s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">▲ BUY  </tspan>
+<tspan fill="#c0caf5">0.412 SOL  </tspan>
+<tspan fill="#565f89">[foreign] </tspan>
+<tspan fill="#c0caf5">9xPq…bK  </tspan>
+<tspan fill="#89ddff">CURVE</tspan>
+</text>
+<text x="24" y="311" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.20s" dur="0.28s" fill="freeze"/>
+<tspan fill="#f7768e">▼ SELL </tspan>
+<tspan fill="#c0caf5">0.233 SOL  </tspan>
+<tspan fill="#565f89">[foreign] </tspan>
+<tspan fill="#c0caf5">Kd8s…19  </tspan>
+<tspan fill="#89ddff">CURVE</tspan>
+</text>
+<text x="24" y="330" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.42s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">▲ BUY  </tspan>
+<tspan fill="#c0caf5">0.550 SOL  </tspan>
+<tspan fill="#bb9af7">[own]     </tspan>
+<tspan fill="#c0caf5">8Jk4…op  </tspan>
+<tspan fill="#89ddff">CURVE</tspan>
+</text>
+<text x="24" y="349" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.64s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">▲ BUY  </tspan>
+<tspan fill="#c0caf5">2.740 SOL  </tspan>
+<tspan fill="#565f89">[foreign] </tspan>
+<tspan fill="#c0caf5">Bh3j…07  </tspan>
+<tspan fill="#89ddff">CURVE</tspan>
+<tspan fill="#e0af68">  🐋 WHALE</tspan>
+</text>
+<text x="24" y="368" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.86s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">   Σ foreign </tspan>
+<tspan fill="#7dcfff">18.44 SOL</tspan>
+<tspan fill="#565f89"> · own </tspan>
+<tspan fill="#c0caf5">4.10 SOL</tspan>
+<tspan fill="#565f89"> · realized PnL </tspan>
+<tspan fill="#9ece6a">+0.612 SOL</tspan>
+</text>
+<text x="24" y="387" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.08s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="406" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.30s" dur="0.28s" fill="freeze"/>
+<tspan fill="#bb9af7">★ bonding curve filled → migrated to </tspan>
+<tspan fill="#7dcfff">PumpSwap AMM</tspan>
+<tspan fill="#bb9af7"> · tracking continues</tspan>
+</text>
+<text x="24" y="425" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.52s" dur="0.28s" fill="freeze"/>
+<tspan fill="#f7768e">▼ SELL </tspan>
+<tspan fill="#c0caf5">3.180 SOL  </tspan>
+<tspan fill="#565f89">[foreign] </tspan>
+<tspan fill="#c0caf5">2Zn6…aa  </tspan>
+<tspan fill="#89ddff">PUMPSWAP</tspan>
+<tspan fill="#e0af68">  🐋 WHALE</tspan>
+</text>
+<text x="24" y="444" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.74s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">▲ BUY  </tspan>
+<tspan fill="#c0caf5">0.870 SOL  </tspan>
+<tspan fill="#bb9af7">[own]     </tspan>
+<tspan fill="#c0caf5">3Qw9…xt  </tspan>
+<tspan fill="#89ddff">PUMPSWAP</tspan>
+</text>
+<text x="24" y="463" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.96s" dur="0.28s" fill="freeze"/>
+<tspan fill="#f7768e">▼ SELL </tspan>
+<tspan fill="#c0caf5">1.240 SOL  </tspan>
+<tspan fill="#bb9af7">[own]     </tspan>
+<tspan fill="#c0caf5">Ff2d…aa  </tspan>
+<tspan fill="#89ddff">PUMPSWAP</tspan>
+</text>
+<text x="24" y="482" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.18s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">   Σ foreign </tspan>
+<tspan fill="#7dcfff">71.90 SOL</tspan>
+<tspan fill="#565f89"> · own </tspan>
+<tspan fill="#c0caf5">6.22 SOL</tspan>
+<tspan fill="#565f89"> · realized PnL </tspan>
+<tspan fill="#9ece6a">+1.084 SOL</tspan>
+</text>
+<text x="24" y="501" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.40s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="520" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.62s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">watching mint · </tspan>
+<tspan fill="#565f89">foreign </tspan>
+<tspan fill="#7dcfff">78.1 SOL</tspan>
+<tspan fill="#565f89">  ·  makers </tspan>
+<tspan fill="#c0caf5">142</tspan>
+<tspan fill="#565f89">  ·  PnL </tspan>
+<tspan fill="#9ece6a">+1.08 SOL </tspan>
+<tspan fill="#9ece6a">✓ </tspan>
+<tspan fill="#9ece6a">▊<animate attributeName="opacity" values="1;0;1" dur="1.06s" repeatCount="indefinite"/></tspan>
+</text>
+</g></svg>
